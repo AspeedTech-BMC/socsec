@@ -25,6 +25,46 @@
     },
     {
         "type": "string",
+        "key": "Caliptra_FMC_Hardware_SVN_type1",
+        "w_offset": 8,
+        "bit_offset": 0,
+        "bit_length": 32,
+        "info": "Caliptra fuse: FMC KEY MANIFEST SVN"
+    },
+    {
+        "type": "string",
+        "key": "Caliptra_Runtime_Hardware_SVN_type1_0",
+        "w_offset": 10,
+        "bit_offset": 0,
+        "bit_length": 32,
+        "info": "[31:0] Caliptra fuse: RUNTIME SVN"
+    },
+    {
+        "type": "string",
+        "key": "Caliptra_Runtime_Hardware_SVN_type1_1",
+        "w_offset": 12,
+        "bit_offset": 0,
+        "bit_length": 32,
+        "info": "[63:32] Caliptra fuse: RUNTIME SVN"
+    },
+    {
+        "type": "string",
+        "key": "Caliptra_Runtime_Hardware_SVN_type1_2",
+        "w_offset": 14,
+        "bit_offset": 0,
+        "bit_length": 32,
+        "info": "[95:64] Caliptra fuse: RUNTIME SVN"
+    },
+    {
+        "type": "string",
+        "key": "Caliptra_Runtime_Hardware_SVN_type1_3",
+        "w_offset": 16,
+        "bit_offset": 0,
+        "bit_length": 32,
+        "info": "[127:96] Caliptra fuse: RUNTIME SVN"
+    },
+    {
+        "type": "string",
         "key": "Caliptra_Manufacture_ECC_key_mask",
         "w_offset": 18,
         "bit_offset": 0,
@@ -41,11 +81,11 @@
     },
     {
         "type": "string",
-        "key": "Caliptra_owner_public_key_hash_retire_BK",
+        "key": "Caliptra_Owner_public_key_hash_retire_BK",
         "w_offset": 21,
         "bit_offset": 0,
         "bit_length": 16,
-        "info": "BANK of 3E3"
+        "info": "Mirror of offset 3E3"
     },
     {
         "type": "string",
@@ -53,7 +93,7 @@
         "w_offset": 22,
         "bit_offset": 0,
         "bit_length": 4,
-        "info": "BANK of 3F2"
+        "info": "Mirror of offset 3F2"
     },
     {
         "type": "string",
@@ -61,7 +101,7 @@
         "w_offset": 23,
         "bit_offset": 0,
         "bit_length": 32,
-        "info": "BANK of 3F4"
+        "info": "Mirror of offset 3F3"
     },
     {
         "type": "string",
@@ -69,7 +109,7 @@
         "w_offset": 25,
         "bit_offset": 0,
         "bit_length": 16,
-        "info": "BANK of 420"
+        "info": "Mirror of offset 420"
     },
     {
         "type": "string",
@@ -77,7 +117,7 @@
         "w_offset": 26,
         "bit_offset": 0,
         "bit_length": 16,
-        "info": "BANK of 421"
+        "info": "Mirror of offset 421"
     },
     {
         "type": "string",
@@ -85,7 +125,7 @@
         "w_offset": 27,
         "bit_offset": 0,
         "bit_length": 16,
-        "info": "BANK of otpstrap lsb"
+        "info": "Mirror of otpstrap lsb"
     },
     {
         "type": "string",
@@ -93,6 +133,6 @@
         "w_offset": 28,
         "bit_offset": 0,
         "bit_length": 16,
-        "info": "BANK of otpstrap msb"
+        "info": "Mirror of otpstrap msb"
     }
 ]

@@ -1451,6 +1451,23 @@ class OTP(object):
                 insert_data_bin = bytearray(data_bin)
                 insert_bytearray(insert_data_bin, caliptra_region, w_offset * 2)
 
+            elif info['type'] == 'hex':
+                if value == "":
+                    continue
+
+                w_offset = info['w_offset']
+                bit_length = info['bit_length']
+                hex_value = int(value, 16)
+
+                if hex_value > 2 ** bit_length - 1:
+                    raise OtpError(
+                        '"{}": config value out of range'.format(key))
+
+                byte_length = (bit_length + 7) // 8
+                insert_bytearray(
+                    bytearray(hex_value.to_bytes(byte_length, 'little')),
+                    caliptra_region, w_offset * 2)
+
         return caliptra_region
 
     def make_rbp_region(self, rbp_region_config, rbp_info, rbp_region_size):

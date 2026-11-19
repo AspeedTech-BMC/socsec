@@ -6,7 +6,7 @@
         "bit_offset": 0,
         "bit_length": 43008,
         "info": [
-            "Used for ROM patch code"
+            "Used for ROM patch code. (usr1 & usr2 & usr3)"
         ]
     }
 ]

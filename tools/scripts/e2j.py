@@ -608,8 +608,10 @@ def otpcal_handler_info(sheet, list):
                 if bit_length == 0:
                         continue
 
-                if bit_length > 1:
+                if bit_length > 16:
                         cal['type'] = "string"
+                elif bit_length > 1:
+                        cal['type'] = "hex"
                 else:
                         cal['type'] = "boolean"
 

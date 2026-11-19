@@ -1,6 +1,6 @@
 [
     {
-        "key": "otp_mem_lock_enable",
+        "key": "cfg0_vendor_otp_mem_lock_enable",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 15,
@@ -10,7 +10,7 @@
         ]
     },
     {
-        "key": "wr_protect_puf",
+        "key": "cfg0_vendor_wr_protect_puf",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 14,
@@ -20,7 +20,7 @@
         ]
     },
     {
-        "key": "dis_otp_bist",
+        "key": "cfg0_vendor_dis_otp_bist",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 13,
@@ -30,7 +30,7 @@
         ]
     },
     {
-        "key": "wr_protect_caliptra",
+        "key": "cfg0_vendor_wr_protect_caliptra",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 12,
@@ -40,7 +40,7 @@
         ]
     },
     {
-        "key": "rd_protect_caliptra",
+        "key": "cfg0_vendor_rd_protect_caliptra",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 11,
@@ -50,7 +50,7 @@
         ]
     },
     {
-        "key": "wr_protect_otp_rbp",
+        "key": "cfg0_vendor_wr_protect_otp_rbp",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 10,
@@ -60,7 +60,7 @@
         ]
     },
     {
-        "key": "enable_secure_boot",
+        "key": "cfg0_vendor_enable_secure_boot",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 9,
@@ -70,7 +70,7 @@
         ]
     },
     {
-        "key": "retire_mechanism_option",
+        "key": "cfg0_vendor_retire_mechanism_option",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 8,
@@ -80,7 +80,7 @@
         ]
     },
     {
-        "key": "wr_protect_otp_strap",
+        "key": "cfg0_vendor_wr_protect_otp_strap",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 7,
@@ -90,7 +90,7 @@
         ]
     },
     {
-        "key": "wr_protect_otp_cfg",
+        "key": "cfg0_vendor_wr_protect_otp_cfg",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 6,
@@ -100,7 +100,7 @@
         ]
     },
     {
-        "key": "wr_protect_rom",
+        "key": "cfg0_vendor_wr_protect_rom",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 5,
@@ -110,7 +110,7 @@
         ]
     },
     {
-        "key": "wr_protect_otp_strap_ext",
+        "key": "cfg0_vendor_wr_protect_otp_strap_ext",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 4,
@@ -120,7 +120,7 @@
         ]
     },
     {
-        "key": "rd_protect_otp_strap",
+        "key": "cfg0_vendor_rd_protect_otp_strap",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 3,
@@ -130,7 +130,7 @@
         ]
     },
     {
-        "key": "rd_protect_otp_cfg",
+        "key": "cfg0_vendor_rd_protect_otp_cfg",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 2,
@@ -140,7 +140,7 @@
         ]
     },
     {
-        "key": "rd_protect_rom",
+        "key": "cfg0_vendor_rd_protect_rom",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 1,
@@ -150,7 +150,7 @@
         ]
     },
     {
-        "key": "rd_protect_otp_strap_ext",
+        "key": "cfg0_vendor_rd_protect_otp_strap_ext",
         "type": "boolean",
         "w_offset": 0,
         "bit_offset": 0,
@@ -160,17 +160,151 @@
         ]
     },
     {
-        "key": "CONCFG0_BK",
-        "type": "string",
+        "key": "cfg0_owner_otp_mem_lock_enable",
+        "type": "boolean",
         "w_offset": 1,
-        "bit_offset": 0,
-        "bit_length": 16,
+        "bit_offset": 15,
         "info": [
-            "Read OTPCFG0 = OTPCFG0 | OTPCFG1"
+            "owner config region of OTPCFG0[15]"
         ]
     },
     {
-        "key": "puf_source",
+        "key": "cfg0_owner_wr_protect_puf",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 14,
+        "info": [
+            "owner config region of OTPCFG0[14]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_dis_otp_bist",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 13,
+        "info": [
+            "owner config region of OTPCFG0[13]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_wr_protect_caliptra",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 12,
+        "info": [
+            "owner config region of OTPCFG0[12]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_rd_protect_caliptra",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 11,
+        "info": [
+            "owner config region of OTPCFG0[11]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_wr_protect_otp_rbp",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 10,
+        "info": [
+            "owner config region of OTPCFG0[10]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_enable_secure_boot",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 9,
+        "info": [
+            "owner config region of OTPCFG0[9]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_retire_mechanism_option",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 8,
+        "info": [
+            "owner config region of OTPCFG0[8]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_wr_protect_otp_strap",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 7,
+        "info": [
+            "owner config region of OTPCFG0[7]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_wr_protect_otp_cfg",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 6,
+        "info": [
+            "owner config region of OTPCFG0[6]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_wr_protect_rom",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 5,
+        "info": [
+            "owner config region of OTPCFG0[5]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_wr_protect_otp_strap_ext",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 4,
+        "info": [
+            "owner config region of OTPCFG0[4]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_rd_protect_otp_strap",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 3,
+        "info": [
+            "owner config region of OTPCFG0[3]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_rd_protect_otp_cfg",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 2,
+        "info": [
+            "owner config region of OTPCFG0[2]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_rd_protect_rom",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 1,
+        "info": [
+            "owner config region of OTPCFG0[1]"
+        ]
+    },
+    {
+        "key": "cfg0_owner_rd_protect_otp_strap_ext",
+        "type": "boolean",
+        "w_offset": 1,
+        "bit_offset": 0,
+        "info": [
+            "owner config region of OTPCFG0[0]"
+        ]
+    },
+    {
+        "key": "cfg2_vendor_puf_source",
         "type": "boolean",
         "w_offset": 2,
         "bit_offset": 13,
@@ -179,7 +313,7 @@
         ]
     },
     {
-        "key": "dev_life_cycle_state",
+        "key": "cfg2_vendor_dev_life_cycle_state",
         "type": "string",
         "w_offset": 2,
         "bit_offset": 8,
@@ -192,7 +326,7 @@
         ]
     },
     {
-        "key": "Boot_From_UART_Port_Selection",
+        "key": "cfg2_vendor_Boot_From_UART_Port_Selection",
         "type": "string",
         "w_offset": 2,
         "bit_offset": 6,
@@ -204,7 +338,7 @@
         ]
     },
     {
-        "key": "en_emmc_sw_reset",
+        "key": "cfg2_vendor_en_emmc_sw_reset",
         "type": "boolean",
         "w_offset": 2,
         "bit_offset": 5,
@@ -214,7 +348,7 @@
         ]
     },
     {
-        "key": "dis_boot_msg",
+        "key": "cfg2_vendor_dis_boot_msg",
         "type": "boolean",
         "w_offset": 2,
         "bit_offset": 4,
@@ -224,7 +358,7 @@
         ]
     },
     {
-        "key": "dis_recovery_mode",
+        "key": "cfg2_vendor_dis_recovery_mode",
         "type": "boolean",
         "w_offset": 2,
         "bit_offset": 3,
@@ -234,7 +368,7 @@
         ]
     },
     {
-        "key": "dis_rom_patch",
+        "key": "cfg2_vendor_dis_rom_patch",
         "type": "boolean",
         "w_offset": 2,
         "bit_offset": 0,
@@ -244,13 +378,68 @@
         ]
     },
     {
-        "key": "CONCFG2_BK",
+        "key": "cfg2_owner_puf_source",
+        "type": "boolean",
+        "w_offset": 3,
+        "bit_offset": 13,
+        "info": [
+            "owner config region of OTPCFG2[13]"
+        ]
+    },
+    {
+        "key": "cfg2_owner_dev_life_cycle_state",
         "type": "string",
         "w_offset": 3,
-        "bit_offset": 0,
-        "bit_length": 16,
+        "bit_offset": 8,
+        "bit_length": 2,
         "info": [
-            "Read OTPCFG2 = OTPCFG2 | OTPCFG3"
+            "owner config region of OTPCFG2[9:8] = 8]"
+        ]
+    },
+    {
+        "key": "cfg2_owner_Boot_From_UART_Port_Selection",
+        "type": "string",
+        "w_offset": 3,
+        "bit_offset": 6,
+        "bit_length": 2,
+        "info": [
+            "owner config region of OTPCFG2[7:6] = 6]"
+        ]
+    },
+    {
+        "key": "cfg2_owner_en_emmc_sw_reset",
+        "type": "boolean",
+        "w_offset": 3,
+        "bit_offset": 5,
+        "info": [
+            "owner config region of OTPCFG2[5]"
+        ]
+    },
+    {
+        "key": "cfg2_owner_dis_boot_msg",
+        "type": "boolean",
+        "w_offset": 3,
+        "bit_offset": 4,
+        "info": [
+            "owner config region of OTPCFG2[4]"
+        ]
+    },
+    {
+        "key": "cfg2_owner_dis_recovery_mode",
+        "type": "boolean",
+        "w_offset": 3,
+        "bit_offset": 3,
+        "info": [
+            "owner config region of OTPCFG2[3]"
+        ]
+    },
+    {
+        "key": "cfg2_owner_dis_rom_patch",
+        "type": "boolean",
+        "w_offset": 3,
+        "bit_offset": 0,
+        "info": [
+            "owner config region of OTPCFG2[0]"
         ]
     },
     {
@@ -1010,26 +1199,6 @@
         "bit_length": 16,
         "info": [
             "cptra 0 region size"
-        ]
-    },
-    {
-        "key": "scu0_hwstrap_lock_0",
-        "type": "string",
-        "w_offset": 22,
-        "bit_offset": 0,
-        "bit_length": 16,
-        "info": [
-            "SCU0 hardware strap lock autoload"
-        ]
-    },
-    {
-        "key": "scu0_hwstrap_lock_1",
-        "type": "string",
-        "w_offset": 23,
-        "bit_offset": 0,
-        "bit_length": 16,
-        "info": [
-            "SCU0 hardware strap lock autoload"
         ]
     },
     {
