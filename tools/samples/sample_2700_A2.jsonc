@@ -69,7 +69,7 @@
     "config_region": {
         // OTPCFG0[15]
         // OTP memory lock enable
-        // This bit will lock whole OTP memory and is un recoverable
+        // This bit will lock whole OTP memory and is unrecoverable
         "cfg0_vendor_otp_mem_lock_enable": false,
         // OTPCFG0[14]
         // Enable static write protection of OTPPUF region
@@ -191,6 +191,7 @@
         // owner config region of OTPCFG0[0]
         "cfg0_owner_rd_protect_otp_strap_ext": false,
         // OTPCFG2[13]
+        // PUF source selection.
         // 0: NIST-TRNG
         // 1: SCU-TRNG
         "cfg2_vendor_puf_source": false,
@@ -398,7 +399,7 @@
         // OTPCFG17[14]
         // Enable to turn off UART5 Tx Discard
         "usb_uart5_tx_discard_off": false,
-        // OTPCFG17[13:12]
+        // OTPCFG17[13: 12]
         // UART5 Mode
         // b'00: UART and Device both not connected
         // b'01: UART Real mode, and Device connected
@@ -445,7 +446,7 @@
         // b'10: UART Pseduo mode, and Device connected
         // b'11: UART not connected, but Device connected
         "usb_uart0_mode": "0x0",
-        // OTPCFG18[15:14]
+        // OTPCFG18[15: 14]
         // UART11 Mode
         // b'00: UART and Device both not connected
         // b'01: UART Real mode, and Device connected
@@ -455,7 +456,7 @@
         // OTPCFG18[13]
         // Enable to turn off UART10 Tx Discard
         "usb_uart10_tx_discard_off": false,
-        // OTPCFG18[12:11]
+        // OTPCFG18[12: 11]
         // UART10 Mode
         // b'00: UART and Device both not connected
         // b'01: UART Real mode, and Device connected
@@ -498,7 +499,7 @@
         // OTPCFG18[0]
         // UART6 Mode - msb (bit1)
         "usb_uart6_mode_msb": false,
-        // OTPCFG19[15:13]
+        // OTPCFG19[15: 13]
         // uart11/13/14 routing (hw effect by scu)
         "uart_io_route": "0x0",
         // OTPCFG19[9]
@@ -690,7 +691,7 @@
         // OTPSTRAP[18]/SCU1_010[17]
         // Disable WDT reset full
         // 0: enable 1: disable
-        "Dis_WDTfull": {
+        "Dis_WDTfull_io_die": {
             "value": false,
             "protect": false
         },
@@ -823,14 +824,8 @@
         },
         // OTPSTRAP_EXT1/SCU0_010[25]
         // Disable WDT reset full
-        "Dis_WDTfull": {
+        "Dis_WDTfull_cpu_die": {
             "value": false,
-            "valid": false
-        },
-        // OTPSTRAP_EXT2/SCU1_030[8:7]
-        // Uart Debug timeout selection
-        "udbg_to_sel": {
-            "value": "0x0",
             "valid": false
         },
         // OTPSTRAP_EXT1/SCU0_010[28]
@@ -908,7 +903,7 @@
             "valid": false
         },
         // OTPSTRAP_EXT3/SCU1_030[26]
-        // disable B if ABR enabled
+        // disable B if ABR is active
         // 0: enable 1: disable
         "ABR_dis_B": {
             "value": false,
@@ -1031,8 +1026,8 @@
         }
     },
     "user_region": {
-        // OTPUSR 0x580 - 43008 bits
-        // Used for ROM patch code. (usr1 & usr2 & usr3)
+        // OTPUSR 0x6C0 - 37888 bits
+        // Used for ROM patch code. (usr2 & usr3)
         "ROM_patch": "0x0"
     },
     "secure_region": {

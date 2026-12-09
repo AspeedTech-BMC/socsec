@@ -149,7 +149,7 @@
         ]
     },
     {
-        "key": "Dis_WDTfull",
+        "key": "Dis_WDTfull_io_die",
         "key_type": "strap",
         "type": "boolean",
         "w_offset": 1,
@@ -353,7 +353,7 @@
         ]
     },
     {
-        "key": "Dis_WDTfull",
+        "key": "Dis_WDTfull_cpu_die",
         "key_type": "strap_ext",
         "type": "boolean",
         "w_offset": 1,
@@ -361,20 +361,6 @@
         "info": [
             "Enable WDT reset full",
             "Disable WDT reset full"
-        ]
-    },
-    {
-        "key": "udbg_to_sel",
-        "key_type": "strap_ext",
-        "type": "string",
-        "w_offset": 1,
-        "bit_offset": 10,
-        "bit_length": 2,
-        "info": [
-            "Uart Debug timeout selection = unlimited",
-            "Uart Debug timeout selection",
-            "Uart Debug timeout selection",
-            "Uart Debug timeout selection"
         ]
     },
     {
@@ -430,20 +416,6 @@
         "info": [
             "ROM clear SRAM = disable",
             "ROM clear SRAM = enable"
-        ]
-    },
-    {
-        "key": "udbg_to_sel",
-        "key_type": "strap_ext",
-        "type": "string",
-        "w_offset": 2,
-        "bit_offset": 7,
-        "bit_length": 2,
-        "info": [
-            "Uart Debug timeout selection",
-            "Uart Debug timeout selection",
-            "Uart Debug timeout selection",
-            "Uart Debug timeout selection"
         ]
     },
     {
@@ -518,10 +490,8 @@
         "w_offset": 3,
         "bit_offset": 10,
         "info": [
-            "disable B if ABR disabled",
-            "disable B if ABR enabled",
-            "enable B if ABR enabled",
-            "disable B if ABR enabled"
+            "enable B if ABR is active",
+            "disable B if ABR is active"
         ]
     },
     {

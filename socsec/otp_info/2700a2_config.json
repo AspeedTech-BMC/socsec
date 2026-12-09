@@ -309,7 +309,7 @@
         "w_offset": 2,
         "bit_offset": 13,
         "info": [
-            "0: NIST-TRNG"
+            "PUF source selection."
         ]
     },
     {
