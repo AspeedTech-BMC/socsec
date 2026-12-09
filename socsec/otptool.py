@@ -2107,10 +2107,13 @@ class OTP(object):
 
             writeBinFile(header + strap_all + checksum, strap_image_output)
 
-            # Trasform to actual otp memory content, using first option in strap
+            # Transform to actual otp memory content: only the first of the
+            # 6 hardware-redundant strap value banks is populated, the rest
+            # are left zeroed (this output is a compare-golden, not a
+            # simulation of the post-burn replicated content).
             strap_region_val = strap_region[:4]
             strap_region_pro = strap_region[4:8]
-            strap_region = strap_region_pro + strap_region_val * 6 + bytearray(4)
+            strap_region = strap_region_pro + strap_region_val + bytearray(4 * 5) + bytearray(4)
             writeBinFile(strap_region, strap_binary_output)
             strap_actual_all = strap_region
         else:
