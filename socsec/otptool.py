@@ -1272,25 +1272,27 @@ class OTP(object):
             bytearray(otp_strap_protect.tobytes()), \
             bytearray(otp_strap_ignore.tobytes())
 
+    def find_strap_info(self, strap_info, key, key_type):
+        matches = [i for i in strap_info
+                   if i['key'] == key and i['key_type'] == key_type]
+        if len(matches) > 1:
+            raise OtpError(
+                '"{}" is defined more than once for key_type "{}" in the '
+                'strap schema'.format(key, key_type))
+        if not matches:
+            raise OtpError('"{}" strap is not supported'.format(key))
+        return matches[0]
+
     def make_strap_region(self, otp_strap_config, strap_info, strap_bit_size):
         strap_region = bitarray(strap_bit_size * 2, endian='little')
         strap_region.setall(False)
 
         for config in otp_strap_config:
-            info = None
             key = config
             value = otp_strap_config[config]['value']
             prot = otp_strap_config[config]['protect']
 
-            for i in strap_info:
-                if key == i['key']:
-                    info = i
-                    break
-            if not info:
-                raise OtpError('"{}" strap is not supported'.format(key))
-
-            if info['key_type'] != "strap":
-                continue
+            info = self.find_strap_info(strap_info, key, "strap")
 
             w_offset = info['w_offset']
             bit_offset = info['bit_offset']
@@ -1332,20 +1334,11 @@ class OTP(object):
         strap_ext_region.setall(False)
 
         for config in otp_strap_config:
-            info = None
             key = config
             value = otp_strap_config[config]['value']
             vld = otp_strap_config[config]['valid']
 
-            for i in strap_info:
-                if key == i['key']:
-                    info = i
-                    break
-            if not info:
-                raise OtpError('"{}" strap is not supported'.format(key))
-
-            if info['key_type'] != "strap_ext":
-                continue
+            info = self.find_strap_info(strap_info, key, "strap_ext")
 
             w_offset = info['w_offset']
             bit_offset = info['bit_offset']
